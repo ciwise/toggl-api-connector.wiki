@@ -1,4 +1,4 @@
-# Welcome to the TogglAPI Connector (toggl-api-connector) Wiki!
+# Welcome
 
 Documentation for our TogglAPI connector is found here. We are currently preparing for the v1.0.0 and will address the public when this milestone is reached. Also, we hope to provide v1.0.0 with a software update via Anypoint Studio. The alpha release will be cloneable and can be built and used locally at your own risk.
 
